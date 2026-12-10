@@ -1,8 +1,8 @@
 <!-- House style: no em dashes, no exclamation points, no emoji. -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-  <img src="assets/hero-light.png" width="800" alt="The Bluebox wordmark and the headline “Scale your software factory. Trust what ships.” beside a card in which a coding agent’s Plan, Code, Test steps exchange context and pull requests with Bluebox’s Brief, Check, Fix.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bluebox-hq/.github/main/profile/assets/hero-dark.png">
+  <img src="https://raw.githubusercontent.com/bluebox-hq/.github/main/profile/assets/hero-light.png" width="800" alt="The Bluebox wordmark and the headline “Scale your software factory. Trust what ships.” beside a card in which a coding agent’s Plan, Code, Test steps exchange context and pull requests with Bluebox’s Brief, Check, Fix.">
 </picture>
 
 <h3 align="center">Production context for every coding agent.</h3>
