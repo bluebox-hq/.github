@@ -1,8 +1,4 @@
-<!--
-  bluebox-hq org profile, v1 (December 10, 2026).
-  Copy sources: bluebox.ai build 1.1.21 and the Website 3.0 chat inputs file. Do not add claims that are not on the live site.
-  House style: no em dashes, no exclamation points, no emoji.
--->
+<!-- House style: no em dashes, no exclamation points, no emoji. -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
@@ -55,7 +51,7 @@ Free for individual developers. No credit card to start. [Read the quickstart](h
 
 ## Works with your agents, repos, and telemetry
 
-- **Coding agents:** [GitHub Copilot](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#visual-studio-code) · [Claude Code](https://docs.bluebox.ai/coding-agent-workflows?utm_source=github&utm_medium=org_profile&utm_content=works_with#install-the-claude-code-plugin) · [Grok Build](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#cursor) · [Codex](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#codex) · [Kiro](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#kiro) · [opencode](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#any-other-mcp-client) · [Antigravity](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#any-other-mcp-client) · [Devin Desktop](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#any-other-mcp-client)
+- **Coding agents:** [GitHub Copilot](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#visual-studio-code) · [Claude Code](https://docs.bluebox.ai/coding-agent-workflows?utm_source=github&utm_medium=org_profile&utm_content=works_with#install-the-claude-code-plugin) · [Grok Build](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#grok-build) · [Codex](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#codex) · [Kiro](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#kiro) · [opencode](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#any-other-mcp-client) · [Antigravity](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#any-other-mcp-client) · [Devin Desktop](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with#any-other-mcp-client)
 - **Any other MCP client:** connect to `https://app.bluebox.ai/v1/mcp`. See the [MCP server docs](https://docs.bluebox.ai/mcp-server?utm_source=github&utm_medium=org_profile&utm_content=works_with).
 - **Open standards, no lock-in:** OpenTelemetry for observability, OpenFeature for flags, and OpenInference for AI tracing.
 
